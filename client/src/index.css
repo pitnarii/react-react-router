@@ -1,10 +1,18 @@
-:root {
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-  font-weight: 400;
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  -webkit-text-size-adjust: 100%;
+@theme {
+  --font-sans: 'Kanit', 'Outfit', sans-serif;
+  --color-mintBg: #F3F8F7;
+  --color-creamPeach: #FFF9F3;
+  --color-mahoganyBorder: #3D1C1A;
+  --color-primaryRed: #A82E28;
+  --color-accentTeal: #9CBFB9;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-mintBg);
+  margin: 0;
+  padding: 0;
 }
